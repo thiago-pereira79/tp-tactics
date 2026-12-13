@@ -2,13 +2,14 @@
 
 **O clássico que nunca fica velho.**
 
-[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-FFD65A?labelColor=50372E)](LICENSE)
-![React 19](https://img.shields.io/badge/React-19-FF7657?labelColor=50372E)
-![TypeScript](https://img.shields.io/badge/TypeScript-6-A6CE72?labelColor=50372E)
-![Vite](https://img.shields.io/badge/Vite-8-FFD65A?labelColor=50372E)
-![IA local](https://img.shields.io/badge/IA-Minimax_%2B_Alpha--Beta-F5A9BF?labelColor=50372E)
-![Single-player](https://img.shields.io/badge/single--player-5_n%C3%ADveis-FF7657?labelColor=50372E)
-![PWA](https://img.shields.io/badge/PWA-pt--BR-A6CE72?labelColor=50372E)
+[![Licença MIT](https://img.shields.io/badge/Licen%C3%A7a-MIT-FFD65A?labelColor=50372E)](LICENSE)
+![Publicado](https://img.shields.io/badge/Status-Publicado-A6CE72?labelColor=50372E)
+![React](https://img.shields.io/badge/React-FF7657?logo=react&logoColor=50372E&labelColor=FFF9ED)
+![TypeScript](https://img.shields.io/badge/TypeScript-A6CE72?logo=typescript&logoColor=50372E&labelColor=FFF9ED)
+![Vite](https://img.shields.io/badge/Vite-FFD65A?logo=vite&logoColor=50372E&labelColor=FFF9ED)
+![IA Minimax + Alpha-Beta](https://img.shields.io/badge/IA-Minimax_%2B_Alpha--Beta-F5A9BF?labelColor=50372E)
+![Interface responsiva](https://img.shields.io/badge/Interface-Responsiva-FF7657?labelColor=50372E)
+![GitHub Pages](https://img.shields.io/badge/Publicado_no-GitHub_Pages-A6CE72?logo=githubpages&logoColor=50372E&labelColor=FFF9ED)
 
 [Como jogar](#como-jogar) · [Dificuldades](#cinco-formas-de-jogar-contra-a-máquina) · [Inteligência artificial](#inteligência-artificial) · [Execução local](#como-executar-localmente) · [Publicação](#publicação-no-github-pages)
 
@@ -20,7 +21,8 @@ Thiago Pereira recriou a brincadeira de papel e lápis como um jogo **single-pla
 
 ### Acesso ao jogo
 
-**Publicação pendente.** O endereço previsto é [thiago-pereira79.github.io/tp-tactics/](https://thiago-pereira79.github.io/tp-tactics/). Até o primeiro deploy, veja [como executar localmente](#como-executar-localmente).
+**Jogue online:**\
+[https://thiago-pereira79.github.io/tp-tactics/](https://thiago-pereira79.github.io/tp-tactics/)
 
 ## Capturas do jogo
 
@@ -217,7 +219,7 @@ tp-tactics/
 
 ## Como executar localmente
 
-Use **Node.js 24**, a partir de 24.15.0, e npm. Se já tem a pasta do projeto, abra o terminal nela e comece por `npm ci`. Para obter o código depois do primeiro envio ao GitHub, use os dois primeiros comandos abaixo.
+Use **Node.js 24**, a partir de 24.15.0, e npm. Se já tem a pasta do projeto, abra o terminal nela e comece por `npm ci`. Para clonar o repositório e executar o projeto, use os dois primeiros comandos abaixo.
 
 ```bash
 git clone https://github.com/thiago-pereira79/tp-tactics.git
@@ -266,17 +268,15 @@ Para executar a suíte, use `npm test` e `npm run test:e2e`. Se necessário, ins
 | Qualidade e build | Aprovados | Instalação com `npm ci`, TypeScript, ESLint, Prettier e build de produção. |
 | Preview de produção | Aprovado localmente | Cinco dificuldades, empate, histórico interno, preferências, recarga offline e caminhos em `/tp-tactics/`. |
 
-O Vite estimou **100,34 kB** em gzip para o JavaScript principal e **7,63 kB** para o CSS. Esses números medem o tamanho dos arquivos. O preview e a análise local do workflow não comprovam uma publicação no GitHub.
+O Vite estimou **100,34 kB** em gzip para o JavaScript principal e **7,63 kB** para o CSS. Esses números medem o tamanho dos arquivos no build registrado abaixo.
 
 Veja a [estratégia de testes](docs/TESTING.md) e o [registro da validação anterior](docs/VALIDACAO.md).
 
 ## Publicação no GitHub Pages
 
-1. Acesse [thiago-pereira79/tp-tactics](https://github.com/thiago-pereira79/tp-tactics) e envie o projeto para a branch `main`. Inclua a pasta oculta `.github/`, o lockfile npm, os testes, o código, a documentação e os recursos públicos.
-2. Em **Settings → Pages → Build and deployment → Source**, escolha **GitHub Actions**.
-3. Abra **Actions → Verificar e publicar no GitHub Pages**. Um push em `main` dispara [deploy.yml](.github/workflows/deploy.yml). Se o primeiro envio ocorreu antes da ativação do Pages, use **Run workflow** na `main`.
-4. Acompanhe os jobs `build` e `deploy`. A publicação exige instalação, verificação de tipos, ESLint, formatação, testes, build e validação dos caminhos da PWA. O [workflow de pull requests](.github/workflows/ci.yml) executa verificações sem publicar.
-5. Após a conclusão do deploy, abra a URL exibida no ambiente **github-pages**. Confirme o carregamento dos ícones, jogue uma rodada e teste a recarga.
+O jogo está publicado em [https://thiago-pereira79.github.io/tp-tactics/](https://thiago-pereira79.github.io/tp-tactics/). O workflow automatiza novas publicações quando alterações são enviadas à branch `main`.
+
+Para atualizar a versão publicada, envie as alterações à branch `main` do repositório [thiago-pereira79/tp-tactics](https://github.com/thiago-pereira79/tp-tactics). O [workflow de publicação](.github/workflows/deploy.yml) executa as verificações e o deploy. O [workflow de pull requests](.github/workflows/ci.yml) executa verificações sem publicar.
 
 O Vite serve o desenvolvimento em `/` e usa `/tp-tactics/` no build e no preview por padrão. O workflow passa a base informada pelo Pages em `VITE_BASE_PATH`. O manifesto e o service worker seguem o mesmo escopo. O `HashRouter` mantém a navegação depois de `#`, sem exigir reescrita de URLs no servidor.
 
@@ -294,7 +294,7 @@ git commit -m "Descreva a atualização"
 git push
 ```
 
-Cada novo push na `main` inicia outra publicação, condicionada à aprovação das verificações.
+Cada novo push na `main` inicia uma atualização da publicação, condicionada à aprovação das verificações.
 
 ## Sobre a autoria
 
