@@ -296,10 +296,6 @@ git push
 
 Cada novo push na `main` inicia uma atualização da publicação, condicionada à aprovação das verificações.
 
-## Sobre a autoria
-
-TP TACTICS é um projeto autoral de [Thiago Pereira](https://github.com/thiago-pereira79) para estudo, prática, diversão e portfólio. A implementação combina desenvolvimento de software, UX Engineering, design de interface, design emocional e inteligência artificial aplicada às regras tradicionais do jogo da velha.
-
 ## 📄 Licença
 
 Este projeto está sob a licença **MIT**.
