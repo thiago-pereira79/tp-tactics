@@ -1,0 +1,16 @@
+node_modules/
+build/
+dist/
+dist-ssr/
+dev-dist/
+coverage/
+playwright-report/
+test-results/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+
+# Local authoring history; public assets remain versioned.
+.aistudio/

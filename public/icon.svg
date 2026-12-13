@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="116" fill="#FFD65A" />
+  <rect x="28" y="28" width="456" height="456" rx="92" fill="#FFF9ED" stroke="#50372E" stroke-width="14" />
+  <!-- Playful Retro 3x3 grid lines -->
+  <line x1="196" y1="88" x2="196" y2="424" stroke="#E8D2AE" stroke-width="14" stroke-linecap="round" />
+  <line x1="316" y1="88" x2="316" y2="424" stroke="#E8D2AE" stroke-width="14" stroke-linecap="round" />
+  <line x1="88" y1="196" x2="424" y2="196" stroke="#E8D2AE" stroke-width="14" stroke-linecap="round" />
+  <line x1="88" y1="316" x2="424" y2="316" stroke="#E8D2AE" stroke-width="14" stroke-linecap="round" />
+  <!-- Papaya X top-left -->
+  <line x1="112" y1="112" x2="168" y2="168" stroke="#FF7657" stroke-width="24" stroke-linecap="round" />
+  <line x1="168" y1="112" x2="112" y2="168" stroke="#FF7657" stroke-width="24" stroke-linecap="round" />
+  <!-- Apple Green O center -->
+  <circle cx="256" cy="256" r="34" stroke="#5B9E2E" stroke-width="24" />
+  <!-- Papaya X bottom-right -->
+  <line x1="344" y1="344" x2="400" y2="400" stroke="#FF7657" stroke-width="24" stroke-linecap="round" />
+  <line x1="400" y1="344" x2="344" y2="400" stroke="#FF7657" stroke-width="24" stroke-linecap="round" />
+</svg>

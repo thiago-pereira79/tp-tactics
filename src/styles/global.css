@@ -1,0 +1,291 @@
+html {
+  font-family: var(--font-sans);
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  min-height: 100svh;
+  min-height: 100dvh;
+  padding-left: env(safe-area-inset-left, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+  background-color: var(--color-bg-primary);
+  background-image:
+    radial-gradient(circle at 12% 16%, rgba(255, 214, 90, 0.24) 0%, transparent 32%),
+    radial-gradient(circle at 88% 18%, rgba(245, 169, 191, 0.22) 0%, transparent 28%),
+    radial-gradient(circle at 82% 84%, rgba(166, 206, 114, 0.2) 0%, transparent 30%),
+    radial-gradient(rgba(201, 167, 126, 0.28) 1px, transparent 1px);
+  background-size:
+    100% 100%,
+    100% 100%,
+    100% 100%,
+    24px 24px;
+  color: var(--color-text-primary);
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+}
+
+button,
+[role='gridcell'],
+select,
+input {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.tp-game .tp-hero-title {
+  font-size: min(var(--text-hero), 27cqi);
+}
+
+/* O painel deve caber também quando a área visível é menor que a janela. */
+.tp-dialog {
+  padding-top: max(10px, env(safe-area-inset-top));
+  padding-bottom: max(10px, env(safe-area-inset-bottom));
+  padding-inline: max(10px, env(safe-area-inset-left), env(safe-area-inset-right));
+}
+
+@media (min-width: 320px) {
+  .tp-dialog {
+    padding-top: max(16px, env(safe-area-inset-top));
+    padding-bottom: max(16px, env(safe-area-inset-bottom));
+    padding-inline: max(16px, env(safe-area-inset-left), env(safe-area-inset-right));
+  }
+}
+
+/* Com uma dobradiça explícita, mantenha jogo e diálogo no primeiro segmento. */
+@media (horizontal-viewport-segments: 2), (horizontal-viewport-segments: 3) {
+  #root,
+  .tp-dialog {
+    width: env(viewport-segment-width 0 0, 100%);
+  }
+
+  .tp-game main > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .tp-game main section {
+    grid-area: auto;
+  }
+}
+
+@media (vertical-viewport-segments: 2) {
+  #root,
+  .tp-dialog {
+    height: env(viewport-segment-height 0 0, 100dvh);
+  }
+
+  #root {
+    overflow-y: auto;
+  }
+
+  #root:has(.tp-dialog) {
+    overflow: hidden;
+  }
+
+  .tp-game {
+    min-height: 100%;
+  }
+
+  .tp-play-area {
+    max-width: clamp(200px, calc(env(viewport-segment-height 0 0, 100dvh) - 24px), 400px);
+  }
+}
+
+/* Accessible focus rings */
+:focus-visible {
+  outline: 3px solid var(--color-papaya-ink);
+  outline-offset: 2px;
+}
+
+/* Playful Retro Card & Button tactile surfaces */
+.tp-surface {
+  background-color: var(--color-surface);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-toy);
+}
+
+.tp-toy-frame {
+  background-color: var(--color-surface);
+  border: 2.5px solid var(--color-ink-edge);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 4px 0 var(--color-ink-edge);
+}
+
+/* Playful Micro-interactions (compositor-only transform & opacity) */
+@keyframes tp-pop-elastic {
+  0% {
+    opacity: 0;
+    transform: scale(0.45) rotate(-6deg);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.1) rotate(2deg);
+  }
+  82% {
+    transform: scale(0.96) rotate(-1deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@keyframes tp-draw-stroke {
+  from {
+    stroke-dashoffset: 120;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes tp-draw-winline {
+  from {
+    stroke-dashoffset: 160;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes tp-win-tile {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  45% {
+    transform: scale(1.045);
+  }
+}
+
+@keyframes tp-score-pop {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.25);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes tp-confetti-burst {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0) scale(0.4) rotate(0deg);
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--tx, 0px), var(--ty, -64px), 0) scale(1)
+      rotate(var(--rot, 140deg));
+  }
+}
+
+@keyframes tp-fade-slide {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes tp-float-gentle {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-4px) rotate(4deg);
+  }
+}
+
+.tp-animate-symbol {
+  animation: tp-pop-elastic 300ms var(--ease-playful) forwards;
+}
+
+.tp-animate-stroke {
+  stroke-dasharray: 120;
+  stroke-dashoffset: 120;
+  animation: tp-draw-stroke 260ms var(--ease-tactical) forwards;
+}
+
+.tp-animate-winline {
+  stroke-dasharray: 160;
+  stroke-dashoffset: 160;
+  animation: tp-draw-winline 360ms var(--ease-tactical) forwards;
+}
+
+.tp-animate-win-tile {
+  animation: tp-win-tile 480ms var(--ease-playful);
+}
+
+.tp-animate-score {
+  animation: tp-score-pop 340ms var(--ease-playful);
+}
+
+.tp-animate-confetti {
+  animation: tp-confetti-burst 850ms cubic-bezier(0.2, 0.85, 0.35, 1) forwards;
+}
+
+.tp-animate-page {
+  animation: tp-fade-slide var(--duration-normal) var(--ease-tactical);
+}
+
+.tp-animate-float {
+  animation: tp-float-gentle 4.5s ease-in-out infinite;
+}
+
+/* Reduced motion compliance */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .tp-animate-symbol,
+  .tp-animate-stroke,
+  .tp-animate-winline,
+  .tp-animate-win-tile,
+  .tp-animate-score,
+  .tp-animate-confetti,
+  .tp-animate-page,
+  .tp-animate-float {
+    animation: none !important;
+    stroke-dashoffset: 0 !important;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+html.reduced-motion .tp-animate-symbol,
+html.reduced-motion .tp-animate-stroke,
+html.reduced-motion .tp-animate-winline,
+html.reduced-motion .tp-animate-win-tile,
+html.reduced-motion .tp-animate-score,
+html.reduced-motion .tp-animate-confetti,
+html.reduced-motion .tp-animate-page,
+html.reduced-motion .tp-animate-float {
+  animation: none !important;
+  stroke-dashoffset: 0 !important;
+}
+
+html.reduced-motion *,
+html.reduced-motion *::before,
+html.reduced-motion *::after {
+  transition-duration: 0.01ms !important;
+  animation-duration: 0.01ms !important;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "TP TACTICS",
+  "description": "TP TACTICS — Think. Play. Evolve. Strategic Human vs. Machine Tic-Tac-Toe platform powered by local Minimax and Alpha-Beta Pruning AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

@@ -1,0 +1,163 @@
+[
+  {
+    "width": 824,
+    "height": 700,
+    "orientation": "vertical",
+    "offset": 400,
+    "maskLength": 24,
+    "errors": [],
+    "jogo": {
+      "v": false,
+      "h": false,
+      "tri": false,
+      "posture": "continuous",
+      "segments": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 824,
+          "height": 700,
+          "top": 0,
+          "right": 824,
+          "bottom": 700,
+          "left": 0
+        }
+      ],
+      "grid": [
+        212,
+        532,
+        400,
+        400
+      ],
+      "main": [
+        0,
+        68,
+        824,
+        960
+      ],
+      "panel": null
+    },
+    "config": {
+      "v": false,
+      "h": false,
+      "tri": false,
+      "posture": "folded",
+      "segments": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 824,
+          "height": 700,
+          "top": 0,
+          "right": 824,
+          "bottom": 700,
+          "left": 0
+        }
+      ],
+      "grid": [
+        212,
+        532,
+        400,
+        400
+      ],
+      "main": [
+        0,
+        68,
+        824,
+        960
+      ],
+      "panel": [
+        188,
+        35,
+        448,
+        630
+      ]
+    },
+    "casa": "Linha 1, coluna 1, X"
+  },
+  {
+    "width": 720,
+    "height": 720,
+    "orientation": "horizontal",
+    "offset": 350,
+    "maskLength": 20,
+    "errors": [],
+    "jogo": {
+      "v": false,
+      "h": false,
+      "tri": false,
+      "posture": "continuous",
+      "segments": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 720,
+          "height": 720,
+          "top": 0,
+          "right": 720,
+          "bottom": 720,
+          "left": 0
+        }
+      ],
+      "grid": [
+        160,
+        529,
+        400,
+        400
+      ],
+      "main": [
+        0,
+        68,
+        720,
+        957
+      ],
+      "panel": null
+    },
+    "config": {
+      "v": false,
+      "h": false,
+      "tri": false,
+      "posture": "folded",
+      "segments": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 720,
+          "height": 720,
+          "top": 0,
+          "right": 720,
+          "bottom": 720,
+          "left": 0
+        }
+      ],
+      "grid": [
+        160,
+        529,
+        400,
+        400
+      ],
+      "main": [
+        0,
+        68,
+        720,
+        957
+      ],
+      "panel": [
+        136,
+        36,
+        448,
+        648
+      ]
+    },
+    "casa": "Linha 1, coluna 1, X"
+  },
+  {
+    "width": 1200,
+    "height": 800,
+    "orientation": "vertical",
+    "offset": 390,
+    "maskLength": 15,
+    "errors": [],
+    "error": "cdpSession.send: Protocol error (Emulation.setDisplayFeaturesOverride): Only one display feature is supported"
+  }
+]

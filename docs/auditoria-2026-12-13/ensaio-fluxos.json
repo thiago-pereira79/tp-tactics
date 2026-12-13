@@ -1,0 +1,66 @@
+[
+  {
+    "e": "chromium",
+    "dpr": 3,
+    "errors": [],
+    "profile": [
+      3,
+      true,
+      true
+    ],
+    "redirect": "http://127.0.0.1:4187/tp-tactics/#/",
+    "name": true,
+    "nameWidth": [
+      24,
+      75,
+      75
+    ],
+    "levels": 5,
+    "resize": 10,
+    "score": [
+      "0",
+      "1",
+      "0"
+    ],
+    "outcome": "Deu velha! Bora de novo?",
+    "reset": true
+  },
+  {
+    "e": "webkit",
+    "dpr": 2,
+    "errors": [],
+    "profile": [
+      2,
+      true,
+      true
+    ],
+    "redirect": "http://127.0.0.1:4187/tp-tactics/#/",
+    "name": true,
+    "nameWidth": [
+      24,
+      75,
+      75
+    ],
+    "levels": 5,
+    "resize": 10,
+    "score": [
+      "1",
+      "0",
+      "0"
+    ],
+    "outcome": "Você mandou bem! Bora de novo?",
+    "reset": true
+  },
+  {
+    "e": "chrome",
+    "dpr": 1.5,
+    "errors": [],
+    "profile": [
+      1.5,
+      true,
+      false
+    ],
+    "redirect": "http://127.0.0.1:4187/tp-tactics/#/",
+    "failure": "locator.tap: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Configurações', exact: true }).first()\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" aria-label=\"Configurações\" class=\"inline-flex items-center justify-center w-[44px] h-[44px] rounded-xl border-2 border-[var(--color-ink-e"
+  }
+]

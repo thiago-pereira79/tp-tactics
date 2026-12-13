@@ -1,0 +1,145 @@
+{
+  "errors": [],
+  "jogo": {
+    "checks": 18,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [
+      [
+        "aria-required-children",
+        1,
+        [
+          ".aspect-square"
+        ],
+        "Fix any of the following:\n  Element has children which are not allowed: [role=gridcell]"
+      ],
+      [
+        "aria-required-parent",
+        9,
+        [
+          "button[aria-label=\"Linha 1, coluna 1, vazia\"]"
+        ],
+        "Fix any of the following:\n  Required ARIA parent role not present: row"
+      ],
+      [
+        "color-contrast",
+        1,
+        [
+          ".bg-\\[var\\(--color-accent\\)\\] > span"
+        ],
+        "Fix any of the following:\n  Element has insufficient color contrast of 4.44 (foreground color: #fff9ed, background color: #cf4424, font size: 10.2pt (13.6px), font weight: bold). Expected contrast ratio of 4.5:1"
+      ]
+    ]
+  },
+  "Configurações": {
+    "checks": 22,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [
+      [
+        "aria-required-children",
+        1,
+        [
+          ".aspect-square"
+        ],
+        "Fix any of the following:\n  Element has children which are not allowed: [role=gridcell]"
+      ],
+      [
+        "aria-required-parent",
+        9,
+        [
+          "button[aria-label=\"Linha 1, coluna 1, vazia\"]"
+        ],
+        "Fix any of the following:\n  Required ARIA parent role not present: row"
+      ],
+      [
+        "color-contrast",
+        2,
+        [
+          ".min-h-\\[48px\\].bg-\\[var\\(--color-accent\\)\\].sm\\:px-5 > span"
+        ],
+        "Fix any of the following:\n  Element has insufficient color contrast of 4.44 (foreground color: #fff9ed, background color: #cf4424, font size: 10.2pt (13.6px), font weight: bold). Expected contrast ratio of 4.5:1"
+      ]
+    ]
+  },
+  "nome": "M",
+  "foco": "Fechar",
+  "Como jogar": {
+    "checks": 22,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [
+      [
+        "aria-required-children",
+        1,
+        [
+          ".select-none"
+        ],
+        "Fix any of the following:\n  Element has children which are not allowed: [role=gridcell]"
+      ],
+      [
+        "aria-required-parent",
+        9,
+        [
+          "button[aria-label=\"Linha 1, coluna 1, vazia\"]"
+        ],
+        "Fix any of the following:\n  Required ARIA parent role not present: row"
+      ],
+      [
+        "color-contrast",
+        2,
+        [
+          ".min-h-\\[48px\\].bg-\\[var\\(--color-accent\\)\\].sm\\:px-5 > span"
+        ],
+        "Fix any of the following:\n  Element has insufficient color contrast of 4.44 (foreground color: #fff9ed, background color: #cf4424, font size: 10.2pt (13.6px), font weight: bold). Expected contrast ratio of 4.5:1"
+      ]
+    ]
+  },
+  "offline": [
+    [
+      "",
+      -19,
+      59,
+      true
+    ],
+    [
+      "",
+      -19,
+      59,
+      true
+    ],
+    [
+      "",
+      -19,
+      59,
+      true
+    ],
+    [
+      "Nova partida",
+      92,
+      140,
+      true
+    ],
+    [
+      "Zerar placar",
+      152,
+      200,
+      true
+    ],
+    [
+      "© 2026 Thiago Pereira",
+      224,
+      256,
+      true
+    ],
+    [
+      "Sem internet — você continua jogando normalmente",
+      188,
+      240,
+      true
+    ]
+  ]
+}

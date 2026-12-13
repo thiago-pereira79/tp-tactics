@@ -1,0 +1,62 @@
+:root {
+  /* Playful Retro — Happy Childhood — Casual Game Design */
+  --color-bg-primary: #fff9ed; /* Vanilla */
+  --color-bg-secondary: #ffefc2; /* Soft Sunny Cream */
+  --color-surface: #fffdf8; /* Crisp Warm Tile */
+  --color-surface-elevated: #fff5d6; /* Warm Cream Highlight */
+  --color-surface-subtle: #fce8b2;
+
+  --color-border: #ead4ae; /* Warm Paper Edge */
+  --color-border-strong: #c9a77e;
+  --color-ink-edge: #50372e; /* Chocolate Outline */
+
+  /* Ink */
+  --color-text-primary: #50372e; /* Chocolate */
+  --color-text-secondary: #755346; /* Cocoa Taupe (>= 5.5:1 AA on Vanilla) */
+  --color-text-muted: #866356;
+
+  /* Signature Playful Retro Palette */
+  --color-papaya: #ff7657; /* Papaya */
+  --color-papaya-ink: #cb4122; /* WCAG AA sobre Vanilla */
+  --color-papaya-hover: #b8391c;
+  --color-papaya-symbol: #f25430; /* Expressive SVG X (>= 3.8:1 graphical contrast) */
+  --color-papaya-soft: #ffe2d9;
+
+  --color-yellow: #ffd65a; /* Sunny Yellow */
+  --color-yellow-deep: #e2ad24;
+  --color-yellow-soft: #fff2be;
+
+  --color-green: #a6ce72; /* Apple Green */
+  --color-green-symbol: #498a22; /* Expressive SVG O (>= 4.3:1 graphical contrast) */
+  --color-green-soft: #e6f4d0;
+
+  --color-pink: #f5a9bf; /* Bubblegum Pink */
+  --color-pink-soft: #fde4ec;
+  --color-pink-ink: #9e3157; /* High-contrast rose text on Vanilla */
+
+  /* Board & Game Semantic Tokens */
+  --color-board-frame: #ffd65a; /* Warm Sunny Yellow board frame */
+  --color-board-frame-shadow: #dfb02e;
+  --color-board-cell: #fffdf7;
+  --color-board-cell-shadow: #e6cf9f;
+
+  --color-human: var(--color-papaya-symbol);
+  --color-ai: var(--color-green-symbol);
+
+  --color-success: #3e791d;
+  --color-success-soft: #e5f4cd;
+  --color-warning: #875500;
+  --color-warning-soft: #fff0b8;
+  --color-error: #b73822;
+  --color-error-soft: #ffe2db;
+
+  --color-accent: var(--color-papaya-ink);
+  --color-accent-hover: var(--color-papaya-hover);
+  --color-accent-text: #fff9ed;
+
+  --color-scrim: rgba(80, 55, 46, 0.45);
+  --shadow-toy: 0 4px 0 #ead4ae;
+  --shadow-toy-chocolate: 0 4px 0 #50372e;
+  --shadow-board: 0 7px 0 #dfb02e;
+  --shadow-elevated: 0 14px 32px -10px rgba(80, 55, 46, 0.2);
+}

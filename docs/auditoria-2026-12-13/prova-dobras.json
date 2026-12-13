@@ -1,0 +1,174 @@
+[
+  {
+    "width": 824,
+    "height": 700,
+    "orientation": "vertical",
+    "offset": 400,
+    "maskLength": 24,
+    "errors": [],
+    "jogo": {
+      "v": false,
+      "h": true,
+      "tri": false,
+      "posture": "continuous",
+      "segments": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 700,
+          "top": 0,
+          "right": 400,
+          "bottom": 700,
+          "left": 0
+        },
+        {
+          "x": 424,
+          "y": 0,
+          "width": 400,
+          "height": 700,
+          "top": 0,
+          "right": 824,
+          "bottom": 700,
+          "left": 424
+        }
+      ],
+      "grid": [
+        24,
+        644,
+        352,
+        352
+      ],
+      "main": [
+        0,
+        68,
+        400,
+        1024
+      ],
+      "panel": null
+    },
+    "config": {
+      "v": false,
+      "h": false,
+      "tri": false,
+      "posture": "folded",
+      "segments": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 824,
+          "height": 700,
+          "top": 0,
+          "right": 824,
+          "bottom": 700,
+          "left": 0
+        }
+      ],
+      "grid": [
+        212,
+        532,
+        400,
+        400
+      ],
+      "main": [
+        0,
+        68,
+        824,
+        960
+      ],
+      "panel": [
+        188,
+        35,
+        448,
+        630
+      ]
+    },
+    "casa": "Linha 1, coluna 1, X"
+  },
+  {
+    "width": 720,
+    "height": 720,
+    "orientation": "horizontal",
+    "offset": 350,
+    "maskLength": 20,
+    "errors": [],
+    "jogo": {
+      "v": true,
+      "h": false,
+      "tri": false,
+      "posture": "continuous",
+      "segments": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 720,
+          "height": 350,
+          "top": 0,
+          "right": 720,
+          "bottom": 350,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 370,
+          "width": 720,
+          "height": 350,
+          "top": 370,
+          "right": 720,
+          "bottom": 720,
+          "left": 0
+        }
+      ],
+      "grid": [
+        197,
+        529,
+        326,
+        326
+      ],
+      "main": [
+        0,
+        68,
+        720,
+        883
+      ],
+      "panel": null
+    },
+    "config": {
+      "v": false,
+      "h": false,
+      "tri": false,
+      "posture": "folded",
+      "segments": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 720,
+          "height": 720,
+          "top": 0,
+          "right": 720,
+          "bottom": 720,
+          "left": 0
+        }
+      ],
+      "grid": [
+        160,
+        529,
+        400,
+        400
+      ],
+      "main": [
+        0,
+        68,
+        720,
+        957
+      ],
+      "panel": [
+        136,
+        36,
+        448,
+        648
+      ]
+    },
+    "casa": "Linha 1, coluna 1, X"
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "throttle": 1,
+    "cls": 0.0011216793481281379,
+    "long": 0,
+    "lcp": 340,
+    "fcp": 340,
+    "dom": 227.60000000149012,
+    "transfer": 111114,
+    "start": {
+      "usedSize": 2592432,
+      "documents": 1,
+      "nodes": 235,
+      "jsEventListeners": 185
+    },
+    "interaction": {
+      "paint": 282,
+      "frame": 16.660000000066226,
+      "max": 17.800000000745058
+    },
+    "end": {
+      "usedSize": 3798824,
+      "documents": 1,
+      "nodes": 235,
+      "jsEventListeners": 198
+    }
+  },
+  {
+    "throttle": 1,
+    "cls": 0.0011943504836956804,
+    "long": 0,
+    "lcp": 220,
+    "fcp": 220,
+    "dom": 181.40000000223517,
+    "transfer": 111114,
+    "start": {
+      "usedSize": 2592376,
+      "documents": 1,
+      "nodes": 235,
+      "jsEventListeners": 185
+    },
+    "interaction": {
+      "paint": 20.899999998509884,
+      "frame": 16.675555555522443,
+      "max": 18.199999999254942
+    },
+    "end": {
+      "usedSize": 3796280,
+      "documents": 1,
+      "nodes": 235,
+      "jsEventListeners": 198
+    }
+  },
+  {
+    "throttle": 1,
+    "cls": 0.0011120183299770953,
+    "long": 0,
+    "lcp": 216,
+    "fcp": 216,
+    "dom": 177.90000000223517,
+    "transfer": 111228,
+    "start": {
+      "usedSize": 2592432,
+      "documents": 1,
+      "nodes": 235,
+      "jsEventListeners": 185
+    },
+    "interaction": {
+      "paint": 27.5,
+      "frame": 16.666666666666668,
+      "max": 18.200000002980232
+    },
+    "end": {
+      "usedSize": 3799528,
+      "documents": 1,
+      "nodes": 235,
+      "jsEventListeners": 198
+    }
+  },
+  {
+    "throttle": 4,
+    "cls": 0.0011120183299770953,
+    "long": 0,
+    "lcp": 788,
+    "fcp": 788,
+    "dom": 617.5,
+    "transfer": 111228,
+    "start": {
+      "usedSize": 2592400,
+      "documents": 1,
+      "nodes": 235,
+      "jsEventListeners": 185
+    },
+    "interaction": {
+      "paint": 48.100000001490116,
+      "frame": 16.65333333330022,
+      "max": 18.699999999254942
+    },
+    "end": {
+      "usedSize": 3794096,
+      "documents": 1,
+      "nodes": 235,
+      "jsEventListeners": 198
+    }
+  },
+  {
+    "throttle": 4,
+    "cls": 0.0011216793481281379,
+    "long": 2,
+    "lcp": 860,
+    "fcp": 860,
+    "dom": 655.0999999977648,
+    "transfer": 111114,
+    "start": {
+      "usedSize": 2595068,
+      "documents": 1,
+      "nodes": 235,
+      "jsEventListeners": 185
+    },
+    "interaction": {
+      "paint": 40.599999997764826,
+      "frame": 16.66222222223878,
+      "max": 18
+    },
+    "end": {
+      "usedSize": 3800680,
+      "documents": 1,
+      "nodes": 235,
+      "jsEventListeners": 198
+    }
+  },
+  {
+    "throttle": 4,
+    "cls": 0.0011216793481281379,
+    "long": 2,
+    "lcp": 920,
+    "fcp": 920,
+    "dom": 667.3000000007451,
+    "transfer": 111114,
+    "start": {
+      "usedSize": 2593244,
+      "documents": 1,
+      "nodes": 235,
+      "jsEventListeners": 185
+    },
+    "interaction": {
+      "paint": 55,
+      "frame": 16.644444444444446,
+      "max": 19.599999997764826
+    },
+    "end": {
+      "usedSize": 3799084,
+      "documents": 1,
+      "nodes": 235,
+      "jsEventListeners": 198
+    }
+  }
+]
